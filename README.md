@@ -38,6 +38,6 @@
 
 <p align="center">
   <a href="https://open.spotify.com/user/31fbpc6wyxzasurvb4fiheqzqdzu" target="_blank">
-    <img src="https://kittinanx.com" alt="Spotify Now Playing" width="250">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fbpc6wyxzasurvb4fiheqzqdzu&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true" alt="Spotify Now Playing" width="250">
   </a>
 </p>
