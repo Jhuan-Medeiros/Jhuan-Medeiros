@@ -12,7 +12,7 @@
 ### 🚀 Sobre Mim
 
 <p>
-  Estou aprendendo C++ e sou competidor da WorldSkills.
+  Competidor da São Paulo Skills, cursando Ciências da Computação e atualmente desenvolvendo em C++ com ROS2 Humble.
 </p>
 
 ### 📈 Estatísticas
