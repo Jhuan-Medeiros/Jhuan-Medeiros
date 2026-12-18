@@ -12,7 +12,7 @@
 ### 🚀 Sobre Mim
 
 <p>
-  Competidor da São Paulo Skills, cursando Ciências da Computação e atualmente desenvolvendo em C++ com ROS2 Humble.
+  Ex competidor da São Paulo Skills e cursando Ciências da Computação.
 </p>
 
 ### 📈 Estatísticas
